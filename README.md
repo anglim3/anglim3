@@ -14,7 +14,7 @@ An open-source breadboard layout maker and renderer, with an MCP server so AI to
 An HVAC duct calculator for friction loss and static pressure.
 
 **[jack.janglim.cloud](https://jack.janglim.cloud)**
-My own site, laid out like an HVAC drawing sheet. Hand-written canvas, SVG and CSS, no frameworks.
+My own site, laid out like an HVAC drawing sheet. Hand(AI)-written canvas, SVG and CSS, no frameworks.
 
 ## Elsewhere
 
